@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML + CSS</title>
+    <style>
+        /*rest*/
+body{
+    margin: 0%;/*هامش لازالة الهوامش الافتراضية*/
+    font-family: Arial, Helvetica, sans-serif;/*تعيين خط افتراضي*/
+    background-color: rgb(210, 210, 210);/*تغيير لون الخلفية*/
+    color: #333;/*لون نص داكن للقراءة الجيدة*/
+
+}
+
+/*Header*/
+
+header{
+    background-color: #1e293b;/*لون الخلفية داكن*/
+color:white;/*لون النص ابيض*/
+padding: 50px;/*حشوة داخلية*/
+text-align:center;/*محاذاة النص الى الوسط*/
+}
+
+
+header h1{
+    margin: 0%;/*ازالة الهامش الافتراضي*/
+}
+
+header p{
+    margin-top: 8px;/*مسافة صغيره فوق لفقرة*/
+    font-size: 18px;/*حجم الخط اكبر*/
+    color: orange;/*لون نص فاتح للفقرة*/
+}
+
+/*Navigation*/
+nav{
+    background-color: black;/*لون خلفية داكن*/
+}
+
+nav ul{
+    list-style: none;/*ازالة نقاط القائمة*/
+    margin: 0%;/*ازالة الهامش الافتراضي*/
+    padding: 0%;/*ازالة الحشوة الافتراضية*/
+    display: flex;/*لترتيب العناصر افقيا استخدام Flexbox*/
+    justify-content: center;/*محاذاة العناصر الى الوسط*/
+}
+
+nav ul li {
+    margin: 0% 15px;/*مسافة افقية ببين العناصر*/
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;/*ازالة التسطير الافتراضي None*/
+    padding: 15px;
+    display: block;/*جعل الرابط كتلة للنقر الكامل*/
+}
+
+nav ul li a :hover{
+    background-color: #334155;
+    border-radius: 5px;
+}
+/*Products*/
+.Products {
+    padding: 40px;
+    text-align: center;
+}
+
+.products h2 {
+    margin-bottom: 30px;
+}
+.product-box {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgb(0, 0, 0,0,1);
+}
+.product-box h3 {
+    margin-top: 0 ;
+}
+
+.product-box img{
+    width: 200px;/*عرض الصوره*/
+    height: 200px;/*ارتفاع الصوره*/
+    border-radius: 10px;/*زوايا مستديره للصوره*/
+}
+
+.Price {
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+/*Button*/
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: midnightblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #1d4ed8;
+}
+
+/*About*/
+.About {
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+/*Footer*/
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+    </style>
+</head>
+
+<body>
+    
+    <!--Header-->
+    <header>
+        <h1>MY SIMPLE STORE</h1>
+        <p>Best Products at Best Prices</p>
+    </header>
+
+    <!--Navigation-->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Cart</a></li>
+            <li><a href="#">Content</a></li>
+        </ul>
+    </nav>
+
+    <!--Products-->
+    <section class="Products">
+        <h2>Our Products</h2>
+
+        <div class="product-box">
+            <h3>Product 1</h3>
+            <img src="Photos/Camera.jpeg">
+            <p class="Price">300$</p>
+            <a href="#" class="btn">Buy New</a>
+        </div>
+
+        <div class="product-box">
+            <h3>Product 2</h3>
+            <img src="Photos/Iphone 15.jpg">
+            <p class="Price">800$</p>
+            <a href="#" class="btn">Buy New</a>
+        </div>
+
+        <div class="product-box">
+        <h3>product 3</h3>
+        <img src="Photos/Pc.jpeg">
+        <p class="Price">1200$</p>
+        <a href="#" class="btn">Buy New</a>
+        </div>
+    </section>
+
+    <!--About-->
+    <section class="About">
+        <h2>About Our Store</h2>
+        <p>
+            This is a clean and professinal store template built using HTML amd CSS Only.
+        </p>
+    </section>
+
+    <!--Footer-->
+    <footer>
+        <p>
+            @ 2025 My Simple Store | info@store.com
+        </p>
+    </footer>
+</body>
+</html>
